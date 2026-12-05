@@ -25,3 +25,6 @@
 .work-dot.is-active{background:#111}
 @media(max-width:900px){.work-track{grid-auto-columns:calc((100% - 20px)/2)}}
 @media(max-width:680px){.work-carousel{grid-template-columns:34px minmax(0,1fr) 34px;gap:7px}.work-arrow{width:34px;height:34px}.work-track{grid-auto-columns:100%;gap:12px}.work-logo{height:190px}.work-controls{margin:12px 41px 0}.work-hint{font-size:8px;letter-spacing:1px}}
+
+/* Floating WhatsApp chat action */
+.floating-whatsapp{display:flex;align-items:center;gap:10px;padding:14px 18px}.chat-icon{width:19px;height:19px;display:block;flex:0 0 auto}
