@@ -2,3 +2,26 @@
 /* Official ARC Studio logo */
 .brand-link{display:inline-flex;align-items:center;flex:0 0 auto;background:#fff;line-height:0}.brand-logo{display:block;width:96px;height:62px;object-fit:contain;object-position:left center}.footer-brand-link{margin-bottom:8px}.footer-brand-logo{width:116px;height:74px}
 @media(max-width:680px){.brand-logo{width:86px;height:56px}.footer-brand-logo{width:108px;height:70px}}
+
+/* Our Work horizontal logo carousel */
+.work-carousel{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center;gap:14px}
+.work-track{display:grid;grid-auto-columns:calc((100% - 40px)/3);grid-auto-flow:column;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;padding:4px 2px 14px;overscroll-behavior-inline:contain}
+.work-track::-webkit-scrollbar{display:none}
+.work-slide{scroll-snap-align:start;border:1px solid var(--line);background:#fff;min-width:0}
+.work-logo{height:205px;padding:25px;display:flex;align-items:center;justify-content:center;background:#f7f7f7}
+.work-logo img{display:block;max-width:100%;max-height:145px;width:auto;height:auto;object-fit:contain}
+.work-slide-copy{padding:22px 20px 24px}
+.work-category{font-size:9px;letter-spacing:1.5px;color:#777;font-weight:700}
+.work-slide h3{font:700 21px Manrope,sans-serif;letter-spacing:-.6px;margin:10px 0 8px}
+.work-slide p{font-size:12px;color:#666;line-height:1.65;margin:0;min-height:40px}
+.work-arrow{width:42px;height:42px;border:1px solid #111;background:#fff;color:#111;display:grid;place-items:center;cursor:pointer;transition:background .2s,color .2s}
+.work-arrow span{font-size:23px;line-height:1}
+.work-arrow:hover{background:#111;color:#fff}
+.work-arrow:disabled{opacity:.3;cursor:not-allowed}
+.work-controls{display:flex;justify-content:space-between;align-items:center;margin:16px 58px 0}
+.work-hint{font-size:9px;letter-spacing:1.4px;color:#777}
+.work-dots{display:flex;gap:8px}
+.work-dot{width:7px;height:7px;padding:0;border:0;border-radius:50%;background:#ccc;cursor:pointer}
+.work-dot.is-active{background:#111}
+@media(max-width:900px){.work-track{grid-auto-columns:calc((100% - 20px)/2)}}
+@media(max-width:680px){.work-carousel{grid-template-columns:34px minmax(0,1fr) 34px;gap:7px}.work-arrow{width:34px;height:34px}.work-track{grid-auto-columns:100%;gap:12px}.work-logo{height:190px}.work-controls{margin:12px 41px 0}.work-hint{font-size:8px;letter-spacing:1px}}
